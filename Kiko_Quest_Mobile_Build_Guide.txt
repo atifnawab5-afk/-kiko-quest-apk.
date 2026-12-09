@@ -1,0 +1,22 @@
+KIKO QUEST — BUILD APK USING ONLY YOUR ANDROID PHONE
+
+You need a free GitHub account and Chrome (or another browser).
+
+1. Download Kiko_Quest_Android_Project.zip from this chat.
+2. Open https://github.com in Chrome and sign in / create a free account.
+3. Create a NEW repository named kiko-quest-apk. Choose Public (simplest for GitHub Actions) and create it.
+4. In the repository, tap Add file > Upload files. Upload the file named Kiko_Quest_Android_Project.zip. Commit the upload.
+5. Create the workflow file:
+   - Tap Add file > Create new file.
+   - In the filename box enter: .github/workflows/build-apk.yml
+   - Open the separate Kiko_Quest_Mobile_Build_Guide.txt only for these instructions; the exact workflow text is supplied in the companion file Kiko_Quest_build-apk.yml. Copy all of that file's contents into GitHub's editor.
+   - Commit the new file.
+6. Open the repository's Actions tab. Select “Build Kiko Quest APK”. Tap Run workflow > Run workflow.
+7. Wait for the run to finish with a green check. Open that run, scroll to Artifacts, and download Kiko-Quest-debug-APK.
+8. Extract the downloaded artifact ZIP on your phone. Inside it, find app-debug.apk. Tap it to install. Android may ask you to allow Chrome or your file manager to install unknown apps; only enable this for the app you trust, then install.
+
+IMPORTANT:
+- The repository must contain the uploaded project ZIP at its top level with the exact name Kiko_Quest_Android_Project.zip.
+- The APK is a DEBUG/testing build, not a Play Store release. It may show an “unknown app” warning because it is not distributed through Play Store.
+- GitHub Actions minutes and account limits can change. If the workflow fails, send me a screenshot of the red error and I can help fix it.
+- Do not upload personal documents, passwords, or private information to the repository. The game source is public if you choose a Public repository.
